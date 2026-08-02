@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://dri4u0xqgwvr4"]
+
+[node name="Player" type="Area2D" unique_id=1044575417]
+metadata/_edit_group_ = true
